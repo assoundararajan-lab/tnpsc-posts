@@ -549,5 +549,52 @@ paint();
   if(Object.keys(c).length){cart=c;save();paint();open();try{history.replaceState(null,'',BASE)}catch(e){}}})();
 })();
 </script>
+  
+<!-- KANIYAN TNUSRB PC 2026 POPUP -->
+<style>
+#kaniyanPCPopup {
+  position:fixed; inset:0; z-index:99999;
+  background:rgba(0,0,0,.75);
+  display:flex; align-items:center; justify-content:center;
+  padding:16px;
+}
+#kaniyanPCPopup .popup-box {
+  background:#fff; border-radius:18px;
+  max-width:390px; width:100%; text-align:center;
+  padding:22px; position:relative;
+  border-top:7px solid #f07818;
+  font-family:Arial,sans-serif;
+}
+#kaniyanPCPopup img {
+  width:100%; max-height:300px; object-fit:contain;
+  border-radius:10px;
+}
+#kaniyanPCPopup h2 {color:#12345a; font-size:23px;}
+#kaniyanPCPopup p {color:#333; line-height:1.7;}
+#kaniyanPCPopup .buy {
+  display:block; background:#f07818; color:white;
+  padding:14px; border-radius:9px; text-decoration:none;
+  font-weight:bold; margin-top:15px;
+}
+#kaniyanPCPopup .close {
+  position:absolute; right:12px; top:8px;
+  border:0; background:#12345a; color:white;
+  border-radius:50%; width:30px; height:30px;
+  font-size:20px; cursor:pointer;
+}
+</style>
+
+<div id="kaniyanPCPopup">
+  <div class="popup-box">
+    <button class="close" onclick="document.getElementById('kaniyanPCPopup').remove()">×</button>
+    <img src="https://static.wixstatic.com/media/82ae38_a97d12fc121947cbbb2e247be0228985~mv2.webp" alt="Kaniyan TNUSRB Police Constable Book 2026">
+    <h2>TNUSRB PC 2026 – தயாராகுங்கள்!</h2>
+    <p><b>Kaniyan Police Constable Book 2026 – தமிழ் வழி.</b></p>
+    <p>இன்றே வாங்கிப் படிக்கத் தொடங்குங்கள்!</p>
+    <a class="buy" href="https://www.tnpscbestbooks.com/product-page/kaniyan-tnusrb-grade-ii-police-constable-book-2026-tamil-medium" target="_blank">BUY NOW</a>
+  </div>
+</div>
+<!-- END POPUP -->
+
 </body>
 </html>
